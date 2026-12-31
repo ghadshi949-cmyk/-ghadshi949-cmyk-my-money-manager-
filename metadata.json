@@ -1,0 +1,6 @@
+{
+  "name": "MY MONEY MANAGER",
+  "description": "माझा पैसा, माझा हिशोब! Personal money management and expense tracker with budgets, reports, reminders, and Marathi, Hindi, and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

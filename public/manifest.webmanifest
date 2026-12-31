@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "MY MONEY MANAGER",
+  "short_name": "MoneyMgr",
+  "description": "Personal money management and expense tracker to track daily income, expenses, savings, budgets, reminders, and financial reports in Marathi, Hindi, and English.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1210",
+  "theme_color": "#059669",
+  "categories": ["finance", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
